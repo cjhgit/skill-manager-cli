@@ -1,0 +1,30 @@
+{
+  "name": "skill-manager-cli",
+  "version": "0.1.0",
+  "description": "CLI tool for managing personal skills/knowledge entries",
+  "type": "module",
+  "bin": {
+    "skm": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsup",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "chalk": "^5.4.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.0",
+    "fuse.js": "^7.0.0",
+    "inquirer": "^12.0.0",
+    "uuid": "^11.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}
